@@ -35,7 +35,7 @@ sell it, or use it for advertising, and it does not store it in iCloud. The copy
 of water read from Health is excluded from iCloud and computer backups.
 
 You can stop sharing at any time: turn off **Sync with Apple Health** in Sip, or change
-Sip's access in the Health app (**Sharing** → **Apps** → **Sip**). Turning sync off removes
+Sip's access in **Settings** → **Privacy & Security** → **Health** → **Sip**. Turning sync off removes
 the copied Health water from Sip. Drinks Sip already saved to Health stay there until you
 delete them in the Health app.
 
